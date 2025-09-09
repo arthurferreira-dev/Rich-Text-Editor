@@ -1,0 +1,5 @@
+# Visual Studio Code Configs
+*.vscode
+
+# Sass/Scss Configs
+*.css.map
