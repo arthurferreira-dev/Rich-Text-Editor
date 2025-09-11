@@ -1,0 +1,58 @@
+@use "sass:list";
+@use "sass:math";
+
+$border-values: ('xs': 0.125rem, 'sm': 0.25rem, 'md': 0.375rem, 'lg': 0.5rem, 'xl': 0.75rem);
+$colors: (hsl(0, 0%, 100%), hsl(0, 0%, 0%));
+
+@each $name, $values in $border-values {
+    .rounded-top-#{$name} {
+        border-top-left-radius: $values;
+        border-top-right-radius: $values;    
+    }
+}
+
+#text-space {
+    $wid: 500px;
+    $hei: (math.div($wid, 2) + math.div($wid, 3) + 50px);
+    $bd-top: 2px solid list.nth($colors, 2);
+    $pad: 3.5px;
+    $line: 1.5em;
+
+    width: $wid;
+    height: $hei;
+    background-color: list.nth($colors, 1);
+    resize: none;
+    border-top: $bd-top;
+    line-height: $line;
+    padding: $pad;
+    padding-top: 5px;
+
+    &:focus {
+        outline: none;
+        border: $bd-top none none none;
+    }
+}
+
+@keyframes shake-gentle {
+    $z: 0;
+
+    0% { 
+        transform: translate($z, $z) rotate($z * 0deg); 
+    }
+
+    25% { 
+        transform: translate(($z + 5) * 1px, ($z + 5) * 1px) rotate(($z + 5) * 1deg);
+    }
+
+    50% { 
+        transform: translate($z, $z) rotate($z * 0deg);
+    }
+
+    75% { 
+        transform: translate(($z - 5) * 1px, ($z + 5) * 1px) rotate(($z - 5) * 1deg);
+    }
+
+    100% { 
+        transform: translate($z, $z) rotate($z * 0deg);
+    }
+}
