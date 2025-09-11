@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: docs/
+
+Sitemap: https://rich-text-editor-eight-phi.vercel.app/sitemap.xml
