@@ -1,0 +1,19 @@
+Rich Text Editor 8
+
+
+Ainda temos 5 funções:
+1. Texto Normal (T)
+2. Texto Negrito (B)
+3. Texto Itálico (I)
+4. Texto Sublinhado (U)
+5. Texto Riscado (S)
+
+
+E uma função legal para você baixar seu texto em .txt (sem estilo porquê ainda está em DEMO).
+
+Ass: Arthur Ferreira Dev
+Date: 11/09/2025
+
+Não esqueça de conferir meus outros projetos!
+
+Link do Site: https://rich-text-editor-eight-phi.vercel.app/
